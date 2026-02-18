@@ -1,0 +1,125 @@
+body{
+    margin:0;
+    font-family:'Cormorant Garamond', serif;
+    background:#ffe6f0;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    padding-top:40px;
+    padding-bottom:40px;
+}
+
+h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    margin-bottom:40px;
+    color:#555;
+}
+
+.hero-img{
+    width:100%;
+    margin-bottom:50px;
+}
+
+/* Sharp corners */
+.step{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    cursor:pointer;
+}
+
+.step h2{
+    margin:0;
+    font-size:22px;
+}
+
+.step p{
+    max-height:0;
+    overflow:hidden;
+    margin-top:0;
+    transition:0.3s;
+}
+
+.step:hover p{
+    max-height:1000px;
+    margin-top:15px;
+}
+
+textarea{
+    width:100%;
+    margin-top:30px;
+    padding:12px;
+    border:1px solid #ccc;
+    font-family:'Cormorant Garamond', serif;
+    resize:none;
+    min-height:80px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:#cc6699;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#b35485;
+}
+
+#displayTip p{
+    background:#ffd6e6;
+    padding:10px;
+    margin-top:10px;
+    color:#333;
+}
+
+/* Dark Mode */
+.dark-mode{
+    background:#121212;
+    color:#f1f1f1;
+}
+
+.dark-mode .step{
+    background:#1e1e1e;
+}
+
+.dark-mode textarea{
+    background:#1e1e1e;
+    color:white;
+    border:1px solid #333;
+}
+
+.dark-mode #displayTip p{
+    background:#2a2a2a;
+    color:white;
+}
+
+.dark-mode button{
+    background:#bb86fc;
+}
+
+.dark-mode button:hover{
+    background:#9a67ea;
+}
+
+.toggle-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+}
+
+@media(max-width:600px){
+    h1{font-size:32px;}
+}

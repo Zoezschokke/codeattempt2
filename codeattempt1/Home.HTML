@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Closet Organization Guide</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<button class="toggle-btn" onclick="toggleMode()">Dark / Light</button>
+
+<div class="container">
+
+<h1>How to Take Control Over a Messy, Overflowing, and Overwhelming Closet</h1>
+<p class="subtitle">Clothes can pile up fast, but with a few simple habits, your wardrobe can be neat, accessible, and stress-free</p>
+
+<img src="try3.jpg" class="hero-img" alt="Closet Image">
+
+<div class="step">
+<h2>1. Declutter Regularly</h2>
+<p>
+Take a hard look at your wardrobe and separate your clothes into categories: keep, donate, or maybe. Be honest… if you haven’t worn something in over a year, it probably deserves a new home. Sorting isn’t just about getting rid of things, it’s about making your daily choices easier, clearing visual clutter, and rediscovering items you truly love. Even if you end up keeping a lot, having a system brings peace of mind and makes your closet feel intentional rather than overwhelming. Sometimes I feel intimidated by getting rid of things I bought or were given as a gift. If you’re unsure, keep a bag in your trunk, or somewhere you can “hide it from yourself” if you don’t miss it, stop by a shelter…
+</p>
+</div>
+
+<div class="step">
+<h2>2. Start Sorting, It's Now or Never</h2>
+<p>
+Donating clothes will make everything easier to manage. Everyone owns at least a few items they haven't worn in over a year. For most people, it is a lot more clothing items than just a few. If you genuinely like all of your clothes, or you still have a crazy amount of clothing after donating, that's okay. Breathe. We can work with this, but why bother keeping clothes that never see the light of day?
+</p>
+</div>
+
+<div class="step">
+<h2>3. Hang up anything that is nice</h2>
+<p>
+You don’t have to fold all of your clean laundry, start by hanging up your nicer clothes, sweaters, button ups, going out tops, dresses, etc. If it is winter put your long sleeves in the front for easy access and short sleeve tops towards the back, if it’s summer do the opposite. If you want to really do the work, put the clothes you love the most towards the front (still in their categories), this way you’ll know exactly where your favorite clothes are! T shirts that aren’t extravagant go into a bin with your shorts, I call this the work from home bin ;)
+</p>
+</div>
+
+<div class="step">
+<h2>4. Try the “Inside-Out Hanger” Trick</h2>
+<p>
+We all end up keeping things we know we could've donated or put in the maybe bin, it's natural. Some people (like me) get very attached to their belongings, and get reminded of something that in reality hasn't been worn in a long time but I swear up and down I love that article of clothing. After putting your clean laundry away and organizing by season and preference, turn all your hangers backward. Yes, all of them. As you wear something and put it back, hang it the normal way. After 3–6 months, look at what’s still facing backward. No drama. No overthinking. If you haven’t reached for it in months chances are it’s not part of your real-life wardrobe. It’s part of your “maybe someday” wardrobe. And we don’t dress for someday. We dress for our actual lives. This method takes the pressure off because you’re not guessing what you wear, you’re seeing it. Your habits will decide for you.
+</p>
+</div>
+
+<div class="step">
+<h2>5. Moving on to pants…</h2>
+<p>
+My pants situation might not seem organized to some, but it totally works for me, and hopefully it works for you! I was sick of throwing my pants up on the shelf and watching the neat piles fall over time. I went to Target and got the biggest clear storage bin I could find (luckily it fit under my bed). I put all my bottoms in this bin, and I mean all of my bottoms, jeans, sweatpants, skirts, pajamas, etc. I just pull it out from under my bed, and BAM I can see everything!! And even better yet ALL of my pants are in one spot so I will always know where a certain pair of pants are. You can even see inside the bin without opening it, it’s like magic.
+</p>
+</div>
+
+<div class="step">
+<h2>6. Maintain it</h2>
+<p>
+Once your closet is organized, the key is maintaining it. Try putting clothes back in their designated spots after wearing them. Do a quick reset once a week to prevent clutter from building up again. Organization isn’t about perfection, it’s about creating a system that works for you and sticking to it.
+</p>
+</div>
+
+<textarea id="userTip" placeholder="Kindly share your helpful tips on organizing clothes"></textarea>
+<button onclick="addTip()">Submit</button>
+
+<div id="displayTip"></div>
+
+</div>
+
+<script>
+function toggleMode(){
+    document.body.classList.toggle("dark-mode");
+}
+
+function addTip(){
+    var tipInput = document.getElementById("userTip");
+    var text = tipInput.value.trim();
+    if(text === "") return;
+
+    var p = document.createElement("p");
+    p.textContent = text;
+
+    document.getElementById("displayTip").appendChild(p);
+    tipInput.value = "";
+}
+</script>
+
+</body>
+</html>
